@@ -1,76 +1,155 @@
-<div align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/3514/3514491.png" alt="ShopNest Logo" width="80" />
-  <h1>ShopNest - Full-Stack MERN E-Commerce App</h1>
-  <p>A professionally engineered, full-stack E-commerce platform built strictly using modern standard React (CRA) on the frontend and Express/MongoDB on the backend.</p>
-</div>
+# AUREON â€“ Full-Stack MERN E-Commerce Platform
 
----
+AUREON is a full-stack e-commerce application built using the MERN stack. It provides product browsing, shopping cart functionality, user authentication, order management, and an admin dashboard.
 
-## 🛠 Tech Stack Details
+## Tech Stack
 
-- **Frontend:** Pure React.js (`react-scripts`), Redux Toolkit (for Cart state management), AuthContext API (for JWT user sessions).
-- **Backend:** Node.js, Express.js architecture mapped with middleware-based routing.
-- **Database:** MongoDB (via Mongoose schemas).
-- **Features:** Unified Admin Dashboard, Direct Cloudinary Content Maps, Personal User Profiles matching mapped Order Histories.
-- **Payments:** Razorpay fully implemented (utilize your test metrics or placeholder).
-- **Cloud Storage:** Cloudinary integration for Product image uploading securely via Multer.
+**Frontend**
+- React.js (Create React App)
+- Redux Toolkit
+- React Router DOM
+- CSS
 
----
+**Backend**
+- Node.js
+- Express.js
+- MongoDB and Mongoose
+- JSON Web Token (JWT) authentication
 
-## 🚀 Quick Start / Local Development Guide
+**Integrations**
+- Cloudinary for product image uploads
+- Razorpay payment integration
+- Nodemailer for email notifications
+- Multer for handling file uploads
 
-The workspace is configured beautifully using a monorepo-friendly setup with `concurrently`, enabling you to start everything from the very root folder.
+## Features
 
-### 1️⃣ Dependencies & Environments
-Make sure you have MongoDB running locally, or map it to a remote database string.
+- User registration and login
+- JWT-based authentication and protected routes
+- Product browsing and product filtering
+- Shopping cart management
+- Order placement and order management
+- User profile and order history
+- Admin dashboard
+- Admin product, order, and user management
+- Product image uploads using Cloudinary
+- Razorpay payment integration
+- Responsive user interface
 
-Inside the `backend/` folder, ensure your `.env` looks like this:
+## Project Structure
+
+```text
+aureon-ecommerce/
+|
+|-- backend/
+|   |-- config/
+|   |-- controllers/
+|   |-- middleware/
+|   |-- models/
+|   |-- routes/
+|   |-- utils/
+|   |-- server.js
+|   |-- package.json
+|   |-- .env.example
+|
+|-- frontend/
+|   |-- public/
+|   |-- src/
+|   |-- package.json
+|
+|-- .gitignore
+|-- package.json
+|-- README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+Install the following before running the project:
+
+- Node.js and npm
+- MongoDB
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd aureon-ecommerce
+```
+
+### 2. Install dependencies
+
+```bash
+npm run install-all
+```
+
+### 3. Configure environment variables
+
+Create a `.env` file inside the `backend` directory.
+
+Add the following configuration and replace the placeholder values with your own credentials:
+
 ```env
 PORT=5000
 NODE_ENV=development
+FRONTEND_URL=http://localhost:3000
+
 MONGO_URI=mongodb://127.0.0.1:27017/shopnest
-JWT_SECRET=super_secret_key
-RAZORPAY_KEY_ID=your_key_id
-RAZORPAY_KEY_SECRET=your_key_secret
+
+JWT_SECRET=your_secure_random_jwt_secret
+
+CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+
+RAZORPAY_KEY_ID=your_razorpay_key_id
+RAZORPAY_KEY_SECRET=your_razorpay_key_secret
+
+GMAIL_USER=your_gmail_address
+GMAIL_PASS=your_gmail_app_password
 ```
 
-From the **root folder** `shopnest/`, trigger a full install across environments:
-```bash
-npm run build
-```
+**Important:** Keep your actual `.env` file private. Never commit API keys, passwords, or other credentials to GitHub.
 
-### 2️⃣ Populate the Database (Seeding)
-Test the platform rapidly featuring beautiful dummy products (Unsplash) and automatic `Admin` role provisioning:
-```bash
-npm run seed
-```
-> **Seed Admin Access:** Email: `admin@shopnest.com` | Password: `password123`
+### 4. Run the application
 
-### 3️⃣ Run Servers Start
-Run this single command at the root to bind the Backend (Port 5000) and Frontend (Port 3000) natively:
+From the project root directory:
+
 ```bash
 npm run dev
 ```
 
----
+The application will run at:
 
-## ☁️ 1-Click Deployment (Render Free-Tier Optimized)
+- Frontend: http://localhost:3000
+- Backend: http://localhost:5000
 
-The server codebase features a seamless fallback mechanic leveraging Node `process.env.NODE_ENV === "production"`. When deployed to Render as a singular instance, the Express backend hosts and correctly resolves static routes to `/frontend/build` rendering the whole platform completely free on 1 Node server.
+## Available Scripts
 
-1. Publish this repo onto **GitHub**.
-2. Go to [Render Dashboard](https://dashboard.render.com).
-3. Connect Repo -> Create a **Web Service**.
-4. Configure Build Command:
-   `npm run render-build` 
-   *(This cleanly installs API + UI node_modules then generates `react-scripts build`)*
-5. Configure Start Command:
-   `npm start`
-6. Open **Advanced > Environment Variables** and map your `.env` fields heavily defining `NODE_ENV = production`.
-7. Hit **Deploy**. The robust path resolving inside `/backend/server.js` hosts it fluidly!
+| Command | Description |
+|---|---|
+| `npm run install-all` | Install all project dependencies |
+| `npm run dev` | Run frontend and backend together |
+| `npm run build` | Build the frontend for production |
+| `npm start` | Start the backend server |
+| `npm run start:backend` | Start the backend in development mode |
+| `npm run start:frontend` | Start the frontend development server |
 
----
+## Security
 
-## 📄 Postman Documentations
-This repository includes a fully-scaffolded API testing toolkit: **`ShopNest_Postman_Collection.json`**. 
-Simply Import this file directly into the local Postman IDE. It features variables like `{{token}}` properly mapped to effortlessly check protected admin/user/order payloads. Happy coding!
+- Environment variables are used for sensitive configuration.
+- JWT is used for authentication.
+- Helmet provides HTTP security headers.
+- Rate limiting helps protect authentication routes.
+- CORS is configured to allow approved frontend origins.
+- Uploaded images are handled through Cloudinary.
+
+## Acknowledgement
+
+This project was originally based on the ShopNest repository by [ShivaMani02](https://github.com/ShivaMani02/aureon-ecommerce), and has been customized and extended during development.
+
+## Author
+
+**Chetan Desale**

@@ -1,45 +1,93 @@
 import React from 'react';
-
-const textualStyle = {
-  maxWidth: '900px',
-  margin: '0 auto',
-  padding: '40px',
-  background: '#18181b',
-  borderRadius: '16px',
-  border: '1px solid rgba(255, 255, 255, 0.05)',
-  lineHeight: '1.8',
-  color: '#a1a1aa'
-};
+import '../styles/info-pages.css';
 
 const Disclaimer = () => {
   return (
-    <div style={textualStyle}>
-      <h2 style={{ color: '#fff', marginBottom: '20px', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '15px' }}>
-        Legal & Site Disclaimer
-      </h2>
-      
-      <p style={{ marginBottom: '20px' }}>
-        The data, interfaces, and graphical components represented across the ShopNest domain strictly act uniquely as an educational development platform. This codebase models rigorous application structures and architectures for purely demonstrative, portfolio-oriented engineering usage.
-      </p>
+    <div className="info-page info-document">
+      <section className="info-hero info-document-hero">
+        <span className="info-eyebrow">IMPORTANT INFORMATION</span>
+        <h1>Disclaimer</h1>
+        <p>
+          Please read this disclaimer to understand the
+          purpose and limitations of the AUREON platform.
+        </p>
+      </section>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>1. Accuracy of Materials</h4>
-      <p style={{ marginBottom: '15px' }}>
-        The materials spanning the ShopNest interface may heavily include dynamic technical, typographical, or dummy photographic elements. Product matrices mapped in the DB pipeline do absolutely not correlate to strictly real physical outputs and are safely populated via generic Unsplash imagery protocols.
-      </p>
+      <section className="info-document-content">
+        <p className="info-document-intro">
+          AUREON is a full-stack e-commerce demonstration
+          project developed for educational, learning, and
+          portfolio purposes. It showcases the features and
+          workflows commonly found in modern online shopping
+          applications.
+        </p>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>2. Payment Processing Restrictions</h4>
-      <p style={{ marginBottom: '15px' }}>
-        No authentic financial variables are handled natively within this environment. All payment endpoints forcefully bind exclusively to external testing-based networks (Sandbox Razorpay environments). No exact deductibles exist.
-      </p>
+        <article className="info-document-section">
+          <h2>1. Demo Products and Information</h2>
+          <p>
+            Product names, descriptions, images, prices,
+            categories, and stock information displayed on
+            this platform are provided for demonstration
+            purposes. They should not be considered verified
+            information about real products or offers.
+          </p>
+        </article>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>3. External Binding Links</h4>
-      <p style={{ marginBottom: '15px' }}>
-        ShopNest operates completely independent domains and takes strictly zero absolute parameter responsibility over the specific contents or behaviors populated via external routing anchors generated implicitly by third-party configurations. 
-      </p>
+        <article className="info-document-section">
+          <h2>2. Orders and Payments</h2>
+          <p>
+            Shopping cart, checkout, order management, and
+            payment-related features demonstrate e-commerce
+            application workflows. AUREON does not offer
+            actual retail purchases or guarantee order
+            fulfilment.
+          </p>
+          <p>
+            Do not enter real payment details or sensitive
+            financial information while exploring this demo.
+          </p>
+        </article>
 
-      <p style={{ marginTop: '30px', fontStyle: 'italic', fontSize: '0.9rem' }}>
-        By interacting natively within this codebase, you unconditionally signal acceptance bounded by these parameters efficiently.
-      </p>
+        <article className="info-document-section">
+          <h2>3. Account and User Information</h2>
+          <p>
+            Registration, login, and account features are
+            included to demonstrate application functionality.
+            Please avoid using passwords or personal
+            information that you use on other services.
+          </p>
+        </article>
+
+        <article className="info-document-section">
+          <h2>4. External Links</h2>
+          <p>
+            This platform may contain links to external
+            websites or services. Those websites operate
+            independently, and AUREON does not control their
+            content, availability, or privacy practices.
+          </p>
+        </article>
+
+        <article className="info-document-section">
+          <h2>5. Accuracy and Availability</h2>
+          <p>
+            The platform is provided as a demonstration.
+            Features, content, and displayed information may
+            change during development. We do not guarantee
+            uninterrupted availability or error-free operation.
+          </p>
+        </article>
+
+        <div className="info-document-callout">
+          <h2>Project Transparency</h2>
+          <p>
+            AUREON is not currently presented as a live
+            commercial retail business. Its purpose is to
+            demonstrate full-stack web development concepts
+            and e-commerce functionality.
+          </p>
+        </div>
+      </section>
     </div>
   );
 };

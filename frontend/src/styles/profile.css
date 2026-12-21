@@ -1,0 +1,301 @@
+﻿/* =========================================
+   AUREON - PREMIUM LIGHT PROFILE DESIGN
+========================================= */
+
+.profile-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 10px;
+}
+
+/* ---------- PROFILE HEADER ---------- */
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+
+    padding: 35px;
+    background: linear-gradient(120deg, #ffffff, #f7f3ec);
+
+    border: 1px solid #eee9e0;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(50, 40, 25, 0.04);
+}
+
+.profile-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-label {
+    display: inline-block;
+    color: #a87945;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.profile-info h2 {
+    color: #252421;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.profile-detail {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #777168;
+    font-size: 14px;
+}
+
+.profile-detail span:first-child {
+    width: 110px;
+}
+
+.profile-detail strong {
+    color: #292824;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* ---------- ACCOUNT BADGE ---------- */
+
+.account-badge {
+    display: inline-block;
+    padding: 6px 13px;
+    background: #f4ebdf;
+    color: #a87945;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ---------- LOGOUT BUTTON ---------- */
+
+.profile-logout {
+    padding: 11px 22px;
+    background: #fff5f3;
+    color: #b34b43;
+    border: 1px solid #f0d8d4;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.profile-logout:hover {
+    background: #b34b43;
+    color: #ffffff;
+    border-color: #b34b43;
+}
+
+/* ---------- ORDER HISTORY ---------- */
+
+.order-history {
+    margin-top: 35px;
+}
+
+.order-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.order-heading h3 {
+    color: #252421;
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+.order-count {
+    padding: 8px 14px;
+    background: #f4ebdf;
+    color: #a87945;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ---------- ORDER CARDS ---------- */
+
+.orders-list {
+    display: grid;
+    gap: 16px;
+}
+
+.order-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 24px;
+
+    background: #ffffff;
+    border: 1px solid #eeeae3;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(50, 40, 25, 0.04);
+    transition: all 0.3s ease;
+}
+
+.order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(50, 40, 25, 0.07);
+}
+
+.order-details {
+    display: grid;
+    gap: 12px;
+}
+
+.order-details p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #777168;
+    font-size: 13px;
+}
+
+.order-details p span {
+    min-width: 95px;
+}
+
+.order-details strong {
+    color: #292824;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.order-details .order-total {
+    color: #a87945;
+    font-size: 15px;
+}
+
+/* ---------- ORDER STATUS ---------- */
+
+.order-status {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.status-delivered {
+    background: #e8f5ed;
+    color: #27834d;
+}
+
+.status-shipped {
+    background: #eaf1fc;
+    color: #3974bd;
+}
+
+.status-pending {
+    background: #fff3df;
+    color: #b17a24;
+}
+
+/* ---------- EMPTY ORDERS ---------- */
+
+.empty-orders {
+    padding: 50px 25px;
+    text-align: center;
+
+    background: #ffffff;
+    border: 1px solid #eeeae3;
+    border-radius: 13px;
+}
+
+.empty-order-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.empty-orders h4 {
+    color: #292824;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.empty-orders p {
+    color: #777168;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.profile-shop-btn {
+    display: inline-block;
+    padding: 12px 23px;
+    background: #252421;
+    color: #ffffff;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.profile-shop-btn:hover {
+    background: #b88a55;
+    color: #ffffff;
+}
+
+/* ---------- LOADING ---------- */
+
+.profile-message {
+    padding: 35px;
+    text-align: center;
+    color: #777168;
+    background: #ffffff;
+    border: 1px solid #eeeae3;
+    border-radius: 12px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 600px) {
+    .profile-container {
+        margin-top: 20px;
+        padding: 0;
+    }
+
+    .profile-header {
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+
+    .profile-info h2 {
+        font-size: 25px;
+    }
+
+    .profile-logout {
+        align-self: flex-start;
+    }
+
+    .order-heading h3 {
+        font-size: 21px;
+    }
+
+    .order-card {
+        padding: 19px;
+    }
+
+    .order-status-wrapper {
+        width: 100%;
+    }
+}

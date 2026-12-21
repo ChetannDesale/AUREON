@@ -1,90 +1,209 @@
+﻿/* ===================================
+   AUREON - PREMIUM LIGHT NAVBAR
+=================================== */
+
 .navbar {
+  width: 100%;
+  min-height: 78px;
+  padding: 14px 5%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 18px 50px;
-  background: rgba(9, 9, 11, 0.8);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #eeeae4;
+
   position: sticky;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
+
+/* Brand */
 
 .navbar-brand a {
-  font-size: 28px;
-  font-weight: 700;
-  color: #fff;
-  letter-spacing: -1px;
   display: flex;
   align-items: center;
-  gap: 10px;
-  text-shadow: 0 2px 10px rgba(249, 115, 22, 0.3);
+  gap: 11px;
+
+  color: #222222;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -1px;
+
+  text-decoration: none;
 }
 
-.navbar-brand a::after {
-  content: '.';
-  color: #f97316;
-  font-size: 36px;
+.navbar-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 10px;
 }
+
+.navbar-brand a span {
+  transition: color 0.3s ease;
+}
+
+.navbar-brand a:hover span {
+  color: #b88a55;
+}
+
+/* Navigation links */
 
 .navbar-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.navbar-links a, .navbar-links span {
-  font-size: 15px;
-  font-weight: 500;
-  color: #a1a1aa;
+.navbar-links li {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-links a {
   position: relative;
+  color: #555555;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
 }
 
 .navbar-links a:hover {
-  color: #fff;
+  color: #b88a55;
 }
 
-.navbar-links a::after {
+/* Underline animation */
+
+.navbar-links a:not(.login-btn)::after {
   content: '';
   position: absolute;
+  bottom: -7px;
+  left: 0;
   width: 0;
   height: 2px;
-  bottom: -6px;
-  left: 0;
-  background: #f97316;
+  background: #b88a55;
   transition: width 0.3s ease;
-  border-radius: 2px;
 }
 
-.navbar-links a:hover::after {
+.navbar-links a:not(.login-btn):hover::after {
   width: 100%;
 }
 
+/* Cart indicator */
+
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-count {
+  min-width: 21px;
+  height: 21px;
+  padding: 0 5px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #b88a55;
+  color: #ffffff;
+
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Login button */
+
+.navbar-links .login-btn {
+  background: #222222;
+  color: #ffffff;
+  padding: 11px 23px;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+.navbar-links .login-btn:hover {
+  background: #b88a55;
+  color: #ffffff;
+}
+
+/* Logout button */
+
 .btn-logout {
+  padding: 9px 17px;
   background: transparent;
-  color: #ef4444;
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  padding: 8px 16px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-weight: 600;
+  color: #a34b43;
+
+  border: 1px solid #ead5d2;
+  border-radius: 7px;
+
   font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .btn-logout:hover {
-  background: rgba(239, 68, 68, 0.1);
-  border-color: #ef4444;
-  transform: translateY(-1px);
+  background: #a34b43;
+  border-color: #a34b43;
+  color: #ffffff;
 }
 
-@media (max-width: 768px) {
+/* Tablet */
+
+@media (max-width: 900px) {
   .navbar {
-    padding: 15px 20px;
+    padding: 14px 3%;
+  }
+
+  .navbar-links {
+    gap: 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .navbar {
     flex-direction: column;
-    gap: 15px;
+    gap: 16px;
+    padding: 15px 12px;
+  }
+
+  .navbar-brand a {
+    font-size: 24px;
+  }
+
+  .navbar-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 20px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+
+  .navbar-links .login-btn {
+    padding: 8px 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar-links {
+    gap: 12px;
   }
 }

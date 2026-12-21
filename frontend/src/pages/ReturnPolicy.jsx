@@ -1,46 +1,83 @@
 import React from 'react';
-
-const textualStyle = {
-  maxWidth: '900px',
-  margin: '0 auto',
-  padding: '40px',
-  background: '#18181b',
-  borderRadius: '16px',
-  border: '1px solid rgba(255, 255, 255, 0.05)',
-  lineHeight: '1.8',
-  color: '#a1a1aa'
-};
+import '../styles/info-pages.css';
 
 const ReturnPolicy = () => {
   return (
-    <div style={textualStyle}>
-      <h2 style={{ color: '#fff', marginBottom: '20px', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '15px' }}>
-        Return & Refund Policy
-      </h2>
-      
-      <p style={{ marginBottom: '20px' }}>
-        At ShopNest, we proudly stand behind the quality of our merchandise. If for any reason you are completely disastified with your purchase, you may securely initiate a return within 30 days of receiving your order.
-      </p>
+    <div className="info-page info-document">
+      <section className="info-hero info-document-hero">
+        <span className="info-eyebrow">CUSTOMER INFORMATION</span>
+        <h1>Return & Refund Policy</h1>
+        <p>
+          Information about returns, refunds, and order
+          processing on the AUREON demonstration platform.
+        </p>
+      </section>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>1. Eligibility for Returns</h4>
-      <p style={{ marginBottom: '15px' }}>
-        To be eligible for a return, the item must be completely unused, housed in the same absolute condition that it was received, and maintained within its original factory packaging. Receipts or proof of purchase mappings are strictly required.
-      </p>
+      <section className="info-document-content">
+        <p className="info-document-intro">
+          AUREON is an educational and portfolio-based
+          e-commerce demonstration project. It is designed
+          to showcase online shopping workflows rather than
+          operate as a real retail business.
+        </p>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>2. Refund Processing</h4>
-      <p style={{ marginBottom: '15px' }}>
-        Once your return is physically received and internally inspected, an immediate email protocol will fire notifying you of the approval status. Approved refunds will cleanly propagate to your original designated Razorpay gateway endpoint within 5-7 business working days naturally.
-      </p>
+        <article className="info-document-section">
+          <h2>1. No Actual Product Sales</h2>
+          <p>
+            Products displayed on AUREON are intended for
+            demonstration purposes. The platform does not
+            currently offer actual product purchases,
+            physical deliveries, or commercial order
+            fulfilment.
+          </p>
+        </article>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>3. Exempted Output Goods</h4>
-      <p style={{ marginBottom: '15px' }}>
-        Certain explicit categories such as perishable items, custom software, digital media, or physically tampered items are heavily restricted and do not qualify for any standard refund sequence.
-      </p>
+        <article className="info-document-section">
+          <h2>2. Returns and Exchanges</h2>
+          <p>
+            Since AUREON is not operating as a live retail
+            store, physical product returns and exchanges
+            are not currently applicable.
+          </p>
+        </article>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>4. Shipping Transit Costs</h4>
-      <p>
-        You will actively remain strictly responsible for covering your own outbound logistical shipping rates associated with returning the item. Restocking fees may conditionally apply.
-      </p>
+        <article className="info-document-section">
+          <h2>3. Refunds and Cancellations</h2>
+          <p>
+            No actual retail payments or commercial
+            transactions are offered through this demo.
+            Therefore, this project does not provide a
+            real-world refund or cancellation service.
+          </p>
+          <p>
+            Any payment-related or order-related screens
+            should be treated as demonstrations of
+            application functionality.
+          </p>
+        </article>
+
+        <article className="info-document-section">
+          <h2>4. Shipping and Delivery</h2>
+          <p>
+            AUREON does not currently arrange physical
+            shipping, delivery, or shipment tracking.
+            Any delivery-related information displayed
+            within the application is for demonstration
+            purposes only.
+          </p>
+        </article>
+
+        <div className="info-document-callout">
+          <h2>Future Policy Updates</h2>
+          <p>
+            If AUREON is developed into a live commercial
+            platform in the future, appropriate return,
+            refund, cancellation, and shipping policies
+            will be published before accepting actual
+            customer orders.
+          </p>
+        </div>
+      </section>
     </div>
   );
 };
