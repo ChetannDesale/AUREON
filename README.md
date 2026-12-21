@@ -1,6 +1,8 @@
-# AUREON â€“ Full-Stack MERN E-Commerce Platform
+﻿# AUREON – Full-Stack MERN E-Commerce Platform
 
-AUREON is a full-stack e-commerce application built using the MERN stack. It provides product browsing, shopping cart functionality, user authentication, order management, and an admin dashboard.
+AUREON is a full-stack e-commerce web application developed using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+
+The project demonstrates modern full-stack development concepts, including user authentication, product management, shopping cart functionality, order management, and an administrative dashboard.
 
 ## Tech Stack
 
@@ -13,20 +15,21 @@ AUREON is a full-stack e-commerce application built using the MERN stack. It pro
 **Backend**
 - Node.js
 - Express.js
-- MongoDB and Mongoose
-- JSON Web Token (JWT) authentication
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT)
 
 **Integrations**
-- Cloudinary for product image uploads
-- Razorpay payment integration
-- Nodemailer for email notifications
-- Multer for handling file uploads
+- Cloudinary – Product image uploads
+- Razorpay – Payment integration
+- Nodemailer – Email notifications
+- Multer – File uploads
 
 ## Features
 
 - User registration and login
 - JWT-based authentication and protected routes
-- Product browsing and product filtering
+- Product browsing and filtering
 - Shopping cart management
 - Order placement and order management
 - User profile and order history
@@ -39,89 +42,85 @@ AUREON is a full-stack e-commerce application built using the MERN stack. It pro
 ## Project Structure
 
 ```text
-aureon-ecommerce/
-|
-|-- backend/
-|   |-- config/
-|   |-- controllers/
-|   |-- middleware/
-|   |-- models/
-|   |-- routes/
-|   |-- utils/
-|   |-- server.js
-|   |-- package.json
-|   |-- .env.example
-|
-|-- frontend/
-|   |-- public/
-|   |-- src/
-|   |-- package.json
-|
-|-- .gitignore
-|-- package.json
-|-- README.md
+AUREON/
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── utils/
+│   ├── server.js
+│   ├── package.json
+│   └── .env.example
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   └── package.json
+│
+├── .gitignore
+├── package.json
+└── README.md
 ```
 
 ## Getting Started
 
 ### Prerequisites
 
-Install the following before running the project:
+Make sure you have installed:
 
-- Node.js and npm
+- Node.js
+- npm
 - MongoDB
 - Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd aureon-ecommerce
+git clone https://github.com/ChetannDesale/AUREON.git
+cd AUREON
 ```
 
-### 2. Install dependencies
+### 2. Install Dependencies
 
 ```bash
 npm run install-all
 ```
 
-### 3. Configure environment variables
+### 3. Configure Environment Variables
 
 Create a `.env` file inside the `backend` directory.
 
-Add the following configuration and replace the placeholder values with your own credentials:
+Add the following configuration and replace the placeholders with your own credentials:
 
 ```env
 PORT=5000
-NODE_ENV=development
-FRONTEND_URL=http://localhost:3000
-
 MONGO_URI=mongodb://127.0.0.1:27017/shopnest
-
-JWT_SECRET=your_secure_random_jwt_secret
-
-CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
-CLOUDINARY_API_KEY=your_cloudinary_api_key
-CLOUDINARY_API_SECRET=your_cloudinary_api_secret
-
+JWT_SECRET=your_jwt_secret_key
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
 RAZORPAY_KEY_ID=your_razorpay_key_id
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-
-GMAIL_USER=your_gmail_address
-GMAIL_PASS=your_gmail_app_password
+GMAIL_USER=your_email@gmail.com
+GMAIL_PASS=your_email_password
+FRONTEND_URL=http://localhost:3000
+NODE_ENV=development
 ```
 
-**Important:** Keep your actual `.env` file private. Never commit API keys, passwords, or other credentials to GitHub.
+**Important:** Never upload your actual `.env` file, passwords, API keys, or other sensitive credentials to GitHub.
 
-### 4. Run the application
+### 4. Run the Application
 
-From the project root directory:
+From the project root directory, execute:
 
 ```bash
 npm run dev
 ```
 
-The application will run at:
+The application will be available at:
 
 - Frontend: http://localhost:3000
 - Backend: http://localhost:5000
@@ -130,26 +129,34 @@ The application will run at:
 
 | Command | Description |
 |---|---|
-| `npm run install-all` | Install all project dependencies |
+| `npm run install-all` | Install frontend and backend dependencies |
 | `npm run dev` | Run frontend and backend together |
-| `npm run build` | Build the frontend for production |
+| `npm run build` | Create an optimized frontend production build |
 | `npm start` | Start the backend server |
-| `npm run start:backend` | Start the backend in development mode |
-| `npm run start:frontend` | Start the frontend development server |
+| `npm run start:backend` | Start the backend |
+| `npm run start:frontend` | Start the frontend |
 
 ## Security
 
-- Environment variables are used for sensitive configuration.
-- JWT is used for authentication.
-- Helmet provides HTTP security headers.
-- Rate limiting helps protect authentication routes.
-- CORS is configured to allow approved frontend origins.
-- Uploaded images are handled through Cloudinary.
+- Environment variables for sensitive configuration
+- JWT-based user authentication
+- Helmet for HTTP security headers
+- Rate limiting for additional API protection
+- CORS configuration
+- Cloudinary-based image uploads
 
-## Acknowledgement
+## Project Disclaimer
 
-This project was originally based on the ShopNest repository by [ShivaMani02](https://github.com/ShivaMani02/aureon-ecommerce), and has been customized and extended during development.
+AUREON is a personal portfolio and educational project developed to demonstrate full-stack web development skills.
+
+It is not a live commercial store. Actual sales, order fulfillment, refunds, and customer transactions are not offered through this demonstration project.
 
 ## Author
 
-**Chetan Desale**
+**Chetan Vinod Desale**
+
+Full-Stack Developer | Backend Development Enthusiast
+
+- GitHub: https://github.com/ChetannDesale
+- LinkedIn: https://www.linkedin.com/in/chetan-desale-4a904a36b/
+- Email: desalechetan9997@gmail.com
